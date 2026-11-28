@@ -13,3 +13,9 @@ A command-line Personal Expense Tracker built with Python and SQLite. Features C
 ## Tech Stack
 * **Language:** Python 3
 * **Database:** SQLite (`sqlite3`)
+
+## Run the application
+Start the application:
+
+   ```powershell
+   python expense_tracker.py
